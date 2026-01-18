@@ -1,0 +1,14 @@
+C:\Users\Admin\Documents\ppp\obj\Debug\net10.0\ppp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Documents\ppp\obj\Debug\net10.0\ppp.AssemblyInfoInputs.cache
+C:\Users\Admin\Documents\ppp\obj\Debug\net10.0\ppp.AssemblyInfo.cs
+C:\Users\Admin\Documents\ppp\obj\Debug\net10.0\ppp.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\ppp\bin\Debug\net10.0\ppp.exe
+C:\Users\Admin\Documents\ppp\bin\Debug\net10.0\ppp.deps.json
+C:\Users\Admin\Documents\ppp\bin\Debug\net10.0\ppp.runtimeconfig.json
+C:\Users\Admin\Documents\ppp\bin\Debug\net10.0\ppp.dll
+C:\Users\Admin\Documents\ppp\bin\Debug\net10.0\ppp.pdb
+C:\Users\Admin\Documents\ppp\obj\Debug\net10.0\ppp.dll
+C:\Users\Admin\Documents\ppp\obj\Debug\net10.0\refint\ppp.dll
+C:\Users\Admin\Documents\ppp\obj\Debug\net10.0\ppp.pdb
+C:\Users\Admin\Documents\ppp\obj\Debug\net10.0\ppp.genruntimeconfig.cache
+C:\Users\Admin\Documents\ppp\obj\Debug\net10.0\ref\ppp.dll
